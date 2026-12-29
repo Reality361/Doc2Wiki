@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Ingestion"
+  short_description: "Review and import documents into Markdown wikis"
+  default_prompt: "Use $knowledge-ingestion to preview a local document import with source tracking."
